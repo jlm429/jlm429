@@ -24,6 +24,10 @@ A nostalgic 3D FPS with Doom-inspired shotgun combat, playable directly in a bro
 
 **[🎮 Play Boomstick](https://jlm429.github.io/boomstick/)**
 
+### [FHIRWatch](https://github.com/jlm429/FHIRWatch)
+
+A healthcare intelligence platform in development for exploring patient populations, identifying potential care gaps, and visualizing clinical trends through HL7 FHIR APIs. Built with TypeScript, Next.js, React, HAPI FHIR, PostgreSQL, and Docker, it uses only synthetic patient data. The project also serves as a case study in human-directed agentic software engineering, using Metaswarm, Superpowers, BEADS, and Codex to coordinate test-driven development and independent design and security reviews.
+
 ### [BackOnTheLangChain](https://github.com/jlm429/backonthelangchain)
 
 Full-stack AI billing and IT support workflow using Jev for fast System 1-style routing and escalation decisions, System 2-style LLMs for reasoning and response generation, and RAG to inject domain-specific knowledge at request time. Includes system evidence, safety gates, and human escalation, with a Python, FastAPI, and LangGraph backend and a Next.js, React, and TypeScript frontend.
