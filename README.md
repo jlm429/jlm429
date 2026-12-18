@@ -26,7 +26,7 @@ A nostalgic 3D FPS with Doom-inspired shotgun combat, playable directly in a bro
 
 ### [FHIRWatch](https://github.com/jlm429/FHIRWatch)
 
-A healthcare intelligence platform in development for exploring patient populations, identifying potential care gaps, and visualizing clinical trends through HL7 FHIR APIs. Built with TypeScript, Next.js, React, HAPI FHIR, PostgreSQL, and Docker, it uses only synthetic patient data. The project also serves as a case study in human-directed agentic software engineering, using Metaswarm, Superpowers, BEADS, and Codex to coordinate test-driven development and independent design and security reviews.
+A healthcare intelligence platform in development for exploring patient populations, identifying potential care gaps, and visualizing clinical trends through HL7 FHIR APIs. An optional local Gemma model translates plain-language questions into query filters users can inspect. Built with TypeScript, Next.js, React, HAPI FHIR, PostgreSQL, and Docker, FHIRWatch uses only synthetic patient data. The project also serves as a case study in human-directed agentic software engineering, using Metaswarm, Superpowers, BEADS, and Codex to coordinate test-driven development and independent design and security reviews.
 
 ### [BackOnTheLangChain](https://github.com/jlm429/backonthelangchain)
 
