@@ -10,13 +10,9 @@ I'm an AI/ML engineer, software developer, educator, and open-source maintainer 
 
 ## Selected Work
 
-### [Earned It](https://github.com/jlm429/earned-it)
+### [FHIRWatch](https://github.com/jlm429/FHIRWatch)
 
-A native iOS family responsibility and allowance app shipped to the Apple App Store. I used an agent-first workflow to enter an unfamiliar ecosystem while retaining human ownership of architecture, validation, debugging, privacy, and release decisions.
-
-The app supports multi-device iCloud synchronization, exact-profile invitations, role-based access, offline and recovery flows, and independent Apple accounts without ads, tracking, external accounts, or a custom backend.
-
-**[📱 Earned It on the App Store](https://apps.apple.com/us/app/earned-it-chore-tracker/id6809452728)**
+A healthcare intelligence platform in development for exploring patient populations, identifying potential care gaps, and visualizing clinical trends through HL7 FHIR APIs. An optional local Gemma model translates plain-language questions into query filters users can inspect. Built with TypeScript, Next.js, React, HAPI FHIR, PostgreSQL, and Docker, FHIRWatch uses only synthetic patient data. The project also serves as a case study in human-directed agentic software engineering, using Metaswarm, Superpowers, BEADS, and Codex to coordinate test-driven development and independent design and security reviews.
 
 ### [Boomstick](https://github.com/jlm429/boomstick)
 
@@ -24,9 +20,13 @@ A nostalgic 3D FPS with Doom-inspired shotgun combat, playable directly in a bro
 
 **[🎮 Play Boomstick](https://jlm429.github.io/boomstick/)**
 
-### [FHIRWatch](https://github.com/jlm429/FHIRWatch)
+### [Earned It](https://github.com/jlm429/earned-it)
 
-A healthcare intelligence platform in development for exploring patient populations, identifying potential care gaps, and visualizing clinical trends through HL7 FHIR APIs. An optional local Gemma model translates plain-language questions into query filters users can inspect. Built with TypeScript, Next.js, React, HAPI FHIR, PostgreSQL, and Docker, FHIRWatch uses only synthetic patient data. The project also serves as a case study in human-directed agentic software engineering, using Metaswarm, Superpowers, BEADS, and Codex to coordinate test-driven development and independent design and security reviews.
+A native iOS family responsibility and allowance app shipped to the Apple App Store. I used an agent-first workflow to enter an unfamiliar ecosystem while retaining human ownership of architecture, validation, debugging, privacy, and release decisions.
+
+The app supports multi-device iCloud synchronization, exact-profile invitations, role-based access, offline and recovery flows, and independent Apple accounts without ads, tracking, external accounts, or a custom backend.
+
+**[📱 Earned It on the App Store](https://apps.apple.com/us/app/earned-it-chore-tracker/id6809452728)**
 
 ### [BackOnTheLangChain](https://github.com/jlm429/backonthelangchain)
 
@@ -85,6 +85,7 @@ Built secure enterprise software, databases, and integrations in HIPAA- and FERP
 
 In addition to maintaining BetterMDPTools and PyPerch, I have contributed to:
 
+- [Metaswarm](https://github.com/dsifry/metaswarm), where I added [task names that identify each design reviewer by role and review round](https://github.com/dsifry/metaswarm/pull/141)
 - [ABAGAIL](https://github.com/pushkar/ABAGAIL), including neural-network configuration improvements, Prim's minimum spanning tree support, and an implementation of the Adam optimizer
 - [mlrose-hiive](https://github.com/hiive/mlrose), an optimization library for machine learning
 - Python, machine learning, and course infrastructure projects
